@@ -5,10 +5,10 @@ const projects = [
   {
     title: 'Omdat We Reizen',
     description:
-      'Duurzame treinreizen door Europa. Sinds 2025 mijn eigen reisorganisatie, met een boekingsplatform dat ik zelf bouw en onderhoud: van databaseontwerp en boekingsflow tot design en CI/CD. Gebouwd met Laravel, Inertia.js en Vue.js.',
+      'Treinreizen voor nieuwsgierige mensen. Sinds 2025 mijn eigen reisorganisatie, met een boekingsplatform dat ik zelf bouw en onderhoud: van databaseontwerp en boekingsflow tot design en CI/CD. Gebouwd met Laravel, Inertia.js en Vue.js.',
     tags: ['Laravel', 'Inertia.js', 'Vue.js', 'Tailwind CSS'],
     link: 'https://omdatwereizen.nl',
-    linkLabel: 'Duurzame treinreizen op omdatwereizen.nl',
+    linkLabel: 'Treinreizen voor nieuwsgierige mensen op omdatwereizen.nl',
   },
   {
     title: `Jelmer — Fotografie`,

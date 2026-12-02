@@ -46,11 +46,11 @@ onMounted(() => {
     <aside aria-label="Reizen per trein" class="mt-10 rounded-r-lg border-l-4 border-sky-400 bg-sky-50 p-5">
       <h3 class="font-semibold text-slate-800">Reizen per trein?</h3>
       <p class="mt-2 text-sm leading-relaxed text-slate-500">
-        Naast development organiseer ik duurzame treinreizen door Europa via Omdat We Reizen.
+        Naast development organiseer ik treinreizen voor nieuwsgierige mensen via Omdat We Reizen.
       </p>
       <a href="https://omdatwereizen.nl" target="_blank" rel="noopener"
         class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-sky-600 transition-colors duration-150 ease-in-out hover:text-sky-700">
-        Duurzame treinreizen door Europa: omdatwereizen.nl
+        Treinreizen voor nieuwsgierige mensen: omdatwereizen.nl
         <span aria-hidden="true">&rarr;</span>
       </a>
     </aside>
